@@ -1,0 +1,16 @@
+DEMO COMMANDS
+
+1. Read all resumes
+python llm_file_assistant.py "Read all resumes in the resumes folder"
+
+2. Find Python experience
+python llm_file_assistant.py "Find resumes mentioning Python experience"
+
+3. Find Java experience
+python llm_file_assistant.py "Find resumes mentioning Java experience"
+
+4. Create a summary
+python llm_file_assistant.py "Create a summary file for resumes/resume_01_aarav.txt"
+
+5. Create a targeted summary
+python llm_file_assistant.py "Read resumes/resume_05_kabir.docx and create a concise summary at output/kabir_summary.txt"

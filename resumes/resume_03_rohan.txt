@@ -1,0 +1,17 @@
+ROHAN VERMA
+Data Engineer
+
+Summary
+Data engineer with experience in Python, SQL and cloud data pipelines.
+
+Skills
+Python, Pandas, SQL, PostgreSQL, Apache Spark, Airflow, AWS S3, Docker.
+
+Experience
+Data Engineer — Analytics Works
+- Built Python ETL pipelines.
+- Developed data quality checks.
+- Optimized SQL queries for reporting workloads.
+
+Education
+M.Sc. Data Science

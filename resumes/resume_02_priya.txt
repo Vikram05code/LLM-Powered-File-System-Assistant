@@ -1,0 +1,18 @@
+PRIYA MEHTA
+Full Stack Developer
+
+Summary
+Full stack engineer experienced in Java, React, Spring Boot and cloud deployment.
+
+Skills
+Java, Spring Boot, REST, React, JavaScript, MySQL, Redis, Docker, Git.
+Python: basic scripting and automation.
+
+Experience
+Software Engineer — Retail Systems
+- Developed product and order management APIs.
+- Built React dashboards.
+- Created Python utilities for test-data generation.
+
+Education
+B.E. Computer Engineering

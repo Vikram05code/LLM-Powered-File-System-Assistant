@@ -1,0 +1,18 @@
+MEERA IYER
+QA Automation Engineer
+
+Summary
+QA automation engineer focused on Java-based test automation and API testing.
+
+Skills
+Java, Selenium, REST Assured, JUnit, TestNG, SQL, Jenkins, Git.
+Python used for small automation utilities.
+
+Experience
+QA Engineer — Enterprise Apps
+- Automated regression suites using Java and Selenium.
+- Created API tests using REST Assured.
+- Built Python scripts for test-report processing.
+
+Education
+B.Tech Information Technology

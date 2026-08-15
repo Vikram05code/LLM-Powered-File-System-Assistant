@@ -1,0 +1,18 @@
+AARAV SHARMA - Backend Java Developer
+
+SUMMARY
+Backend Java Developer with 3 years of experience specializing in Spring Boot, REST APIs, and microservices architecture. Currently working at FinTech Labs where he built payment workflow APIs and achieved 30% improvement in response times.
+
+KEY SKILLS
+Java, Spring Boot, Spring Data JPA, Hibernate, SQL/PostgreSQL, Kafka, Docker, AWS, Python (automation)
+
+EXPERIENCE HIGHLIGHTS
+- Software Engineer at FinTech Labs
+- Designed and implemented Spring Boot REST APIs for payment processing
+- Optimized API performance by 30%
+- Developed Python scripts for log analysis and deployment automation
+
+EDUCATION
+B.Tech in Computer Science
+
+This resume demonstrates strong backend development capabilities with practical experience in fintech, cloud technologies, and performance optimization.
